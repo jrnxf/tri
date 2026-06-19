@@ -7,7 +7,7 @@
 No backend. No upload. Just drop an image and watch it shatter into
 [Delaunay](https://en.wikipedia.org/wiki/Delaunay_triangulation) triangles.
 
-[**Live demo →**](https://tri.vercel.app)
+[**Live demo →**](https://tri-jrnxf-team.vercel.app)
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
