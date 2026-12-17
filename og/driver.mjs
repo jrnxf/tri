@@ -1,4 +1,4 @@
-// Run with: bunx --package playwright bun og/driver.mjs
+// Needs the playwright package and its Chromium (bunx playwright install chromium).
 import { chromium } from 'playwright'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
